@@ -1,0 +1,10 @@
+{
+  "returns": "Return unused products within 30 days of delivery. Keep the original packaging.",
+  "refunds": "Refunds arrive within 7 business days after inspection. Money goes to the original payment method.",
+  "damage": "Report damaged items within 48 hours of delivery. Include a photo of the damage.",
+  "cancel": "Cancel orders before dispatch using the order page.",
+  "shipping": "Standard shipping takes 3 to 5 business days. Express shipping takes 2 business days.",
+  "address": "Change the delivery address before dispatch in account settings.",
+  "warranty": "The warranty covers manufacturing defects for 12 months.",
+  "receipt": "Download invoices from the billing tab under order history."
+}
